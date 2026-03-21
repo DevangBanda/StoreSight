@@ -1,5 +1,5 @@
 # StoreSight
-StoreSight is a production-oriented retail analytics platform that combines a Flask API, React dashboard, MongoDB analytics store, Redis-backed real-time messaging, and a YOLOv8-powered computer vision worker.
+StoreSight is a production-oriented retail analytics platform that combines a Flask API, React dashboard, MongoDB analytics store, Redis-backed real-time messaging, and a YOLOv8-powered computer vision-worker.
 
 ## Highlights
 - Real-time occupancy, zone traffic, entry events, dwell metrics, and recent detections.
